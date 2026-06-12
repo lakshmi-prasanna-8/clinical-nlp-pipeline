@@ -1,0 +1,22 @@
+[
+  {
+    "note_id": "N001",
+    "text": "Patient is a 67-year-old male presenting with chest pain and shortness of breath for the past 3 days. History of hypertension and type 2 diabetes mellitus, currently on metformin 500mg twice daily and lisinopril 10mg once daily. Blood pressure measured at 148/92. EKG shows sinus tachycardia. Recommend cardiology referral and started on aspirin 81mg daily. Follow up in 2 weeks."
+  },
+  {
+    "note_id": "N002",
+    "text": "45-year-old female with a 10-year history of rheumatoid arthritis, currently managed with methotrexate 15mg weekly and folic acid supplementation. Reports increased joint pain in bilateral hands and morning stiffness lasting over an hour. Physical exam reveals synovitis in MCP joints. Plan to increase methotrexate to 20mg weekly and add prednisone 5mg daily for symptom flare. Lab work ordered: CBC, ESR, CRP."
+  },
+  {
+    "note_id": "N003",
+    "text": "Patient presents for follow-up of major depressive disorder. Currently prescribed sertraline 100mg daily, reports improved mood but ongoing insomnia. No suicidal ideation reported. Discussed adding trazodone 50mg at bedtime for sleep. Patient also has a history of asthma, using albuterol inhaler as needed. Continue current regimen and reassess in 4 weeks."
+  },
+  {
+    "note_id": "N004",
+    "text": "78-year-old patient admitted for community-acquired pneumonia. Chest X-ray shows right lower lobe consolidation. Started on ceftriaxone 1g IV daily and azithromycin 500mg daily. Oxygen saturation 91% on room air, placed on 2L nasal cannula. Past medical history significant for COPD and chronic kidney disease stage 3. Monitor renal function closely given antibiotic regimen."
+  },
+  {
+    "note_id": "N005",
+    "text": "Patient is a 52-year-old with newly diagnosed stage II breast cancer, ER/PR positive, HER2 negative. Plan for surgical resection followed by adjuvant chemotherapy with doxorubicin and cyclophosphamide. Discussed tamoxifen for hormone therapy post-chemotherapy. Genetic counseling referral placed for BRCA testing given family history of ovarian cancer."
+  }
+]

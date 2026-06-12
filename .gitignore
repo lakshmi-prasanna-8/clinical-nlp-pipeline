@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+mlflow.db
+*.log
+.DS_Store
+.venv/
+venv/
+data/*.csv
+data/*.json
+!data/sample_notes.json
+notebooks/.ipynb_checkpoints/
