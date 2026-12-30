@@ -3,7 +3,7 @@
 Extracts structured medical entities — diagnoses, medications, dosages,
 procedures, lab values, and more — from clinical notes using a biomedical
 NER model. Includes HIPAA-aware PHI redaction and prior-authorization
-summarization. Built to reflect production clinical NLP systems at Aetna.
+summarization. An independent portfolio project demonstrating clinical NLP and healthcare AI workflows.
 
 [![Python](https://img.shields.io/badge/python-3.11-blue)](https://python.org)
 [![Transformers](https://img.shields.io/badge/Transformers-4.44-orange)](https://huggingface.co)
@@ -39,7 +39,7 @@ summarization. Built to reflect production clinical NLP systems at Aetna.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/clinical-nlp-pipeline.git
+git clone https://github.com/lakshmi-prasanna-8/clinical-nlp-pipeline.git
 cd clinical-nlp-pipeline
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
